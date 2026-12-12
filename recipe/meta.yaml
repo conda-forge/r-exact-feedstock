@@ -3,7 +3,7 @@
 
 package:
   name: r-exact
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fbd0d09ba1a28265f3c6c5043ebcded1f33c89fb46766374e79eae141cfa3342
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
